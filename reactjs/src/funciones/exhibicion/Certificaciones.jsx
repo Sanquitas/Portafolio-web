@@ -8,14 +8,14 @@ export default function Certificaciones({ borderHover, primary }) {
       issuer: "Institución / Plataforma",
       date: "2024",
       description: "Certificación en control de versiones, repositorios y colaboración en equipo.",
-      file: "/certificados/certificado_git.pdf"
+      file: `${import.meta.env.BASE_URL}certificados/certificado_git.pdf`
     },
     {
       title: "Primeros Auxilios",
       issuer: "Institución / Cruz Roja",
       date: "2024",
       description: "Capacitación integral en primeros auxilios básicos y respuesta ante emergencias.",
-      file: "/certificados/certificado_auxilios.pdf"
+      file: `${import.meta.env.BASE_URL}certificados/certificado_auxilios.pdf`
     }
   ]
 
