@@ -11,7 +11,7 @@ export default function CuadriculaProyectos({ borderHover, primary, alSelecciona
       lenguaje: 'Java',
       funcion: 'Digitalizar e integrar la administración completa de la Librería Venecia en una sola plataforma, gestionando inventario, ventas y pedidos.',
       descripcionLarga: 'El proyecto corresponde al desarrollo de un sistema de gestión integral de punto de venta e inventario para la Librería Venecia. La iniciativa surge a partir de la necesidad de solucionar las deficiencias del modelo operativo actual del negocio, apoyado en procesos manuales. El sistema permite realizar el ciclo completo de gestión de libros en el inventario mediante consultas, altas, modificaciones y bajas. Asimismo, incluye un módulo de ventas dinámico, emisión de tickets físicos, seguimiento de pedidos y reportes financieros.',
-      imagenes: ['/ImagenProyectos/Venecia inventario.png', '/ImagenProyectos/Venecia registro.png', '/ImagenProyectos/Venecia venta.png']
+      imagenes: [`${import.meta.env.BASE_URL}ImagenProyectos/Venecia inventario.png`, `${import.meta.env.BASE_URL}ImagenProyectos/Venecia registro.png`, `${import.meta.env.BASE_URL}ImagenProyectos/Venecia venta.png`]
     },
     {
       title: 'Psyke Dispair',
@@ -21,7 +21,7 @@ export default function CuadriculaProyectos({ borderHover, primary, alSelecciona
       lenguaje: 'C#',
       funcion: 'Pasar todos los niveles de los minijuegos para poder tener un mejor final.',
       descripcionLarga: 'Psyke Dispair es un videojuego de novela visual y simulación de vida en tercera persona para PC, desarrollado dentro de la Licenciatura en Ingeniería de Software de la Universidad Autónoma del Estado de México. La historia acompaña a Jared, un joven universitario con un trabajo de medio tiempo que intenta mantenerse a flote en su rutina diaria. La trama no presenta eventos trágicos ni villanos tradicionales, sino que explora la abrumadora presión cotidiana producida por el tiempo limitado y las expectativas de las personas a su alrededor, como la exigente Dra. Cruz en la universidad o sus amigos Andrés y Diego en el parque. Mediante un ciclo de decisiones diarias que comienza en su departamento, el jugador elige qué lugar visitar, lo que provoca que las relaciones o las oportunidades académicas se fortalezcan o se enfríen de manera acumulativa hasta desembocar en distintos finales alternativos.',
-      imagenes: ['/ImagenProyectos/Pskye muebles.png', '/ImagenProyectos/Pskye Editor.png', '/ImagenProyectos/Psyke Poweups.png']
+      imagenes: [`${import.meta.env.BASE_URL}ImagenProyectos/Pskye muebles.png`, `${import.meta.env.BASE_URL}ImagenProyectos/Pskye Editor.png`, `${import.meta.env.BASE_URL}ImagenProyectos/Psyke Poweups.png`]
     }
   ]
 
